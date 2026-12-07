@@ -73,7 +73,7 @@ def plot_bars(summary: pd.DataFrame, grid: str, out_path: Path) -> None:
 
 def main() -> None:
     parser = argparse.ArgumentParser(description="Compara os algoritmos já avaliados num mesmo grid")
-    parser.add_argument("--grid", required=True, choices=["2x2", "4x4"])
+    parser.add_argument("--grid", required=True, choices=["2x2", "4x4", "unisinos"])
     args = parser.parse_args()
 
     df = load_all(args.grid)

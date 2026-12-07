@@ -52,13 +52,14 @@ BASELINES = ("Fixed-Time", "Max-Pressure")
 REFERENCE = common.DEFAULT_REWARD
 
 # Métricas em que menor é melhor -- definem o sinal do ganho % (positivo = melhor).
-LOWER_IS_BETTER = {"waiting_time", "queue", "wait_p95", "wait_max", "co2_kg", "phase_switches"}
+LOWER_IS_BETTER = {"waiting_time", "queue", "pressure", "wait_p95", "wait_max", "co2_kg", "phase_switches"}
 
 SHORT_LABELS = {
     "waiting_time": "Espera média",
     "queue": "Fila média",
     "mean_speed": "Velocidade média",
     "throughput": "Throughput",
+    "pressure": "Pressão",
     "wait_p95": "Espera p95",
     "wait_max": "Espera máxima",
     "co2_kg": "CO₂",

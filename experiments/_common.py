@@ -77,8 +77,9 @@ EVAL_METRICS = [
     ("queue", "Fila média (veículos parados)"),
     ("mean_speed", "Velocidade média (m/s)"),
     ("throughput", "Throughput (veículos concluídos)"),
-    # As quatro abaixo vêm do TrafficProbe (lidas direto do SUMO). Avaliações
+    # As cinco abaixo vêm do TrafficProbe (lidas direto do SUMO). Avaliações
     # antigas não têm essas colunas -- os gráficos usam só as que existirem.
+    ("pressure", "Pressão média por interseção (veículos)"),
     ("wait_p95", "Espera acumulada por veículo, p95 (s)"),
     ("wait_max", "Maior espera acumulada de um veículo (s)"),
     ("co2_kg", "CO₂ estimado (kg por episódio)"),
@@ -90,7 +91,7 @@ EVAL_METRICS = [
 class ExperimentSpec:
     algo: str
     short: str
-    grid_slug: str  # "2x2" ou "4x4" -- vira outputs/<grid_slug>/<short>/
+    grid_slug: str  # "2x2", "4x4" ou "unisinos" -- vira outputs/<grid_slug>/<short>/
     grid_label: str  # "grid 2x2" -- usado em títulos
     model_slug: str
     net_file: Path
@@ -141,7 +142,7 @@ class ExperimentSpec:
 # --------------------------------------------------------------------------
 def make_env(spec: ExperimentSpec, use_gui: bool = False, fixed_ts: bool = False, sumo_seed="random"):
     spec.check_files()
-    return sumo_rl.parallel_env(
+    env = sumo_rl.parallel_env(
         net_file=str(spec.net_file),
         route_file=str(spec.route_file),
         use_gui=use_gui,
@@ -152,6 +153,28 @@ def make_env(spec: ExperimentSpec, use_gui: bool = False, fixed_ts: bool = False
         add_per_agent_info=True,
         fixed_ts=fixed_ts,
     )
+    return pad_heterogeneous(env)
+
+
+def pad_heterogeneous(env):
+    """Iguala os espaços dos semáforos quando eles diferem entre si.
+
+    Redes reais (ex.: unisinos-osm) têm interseções com números diferentes de
+    faixas e de fases verdes, logo observações e ações de tamanhos diferentes --
+    e o parameter sharing (uma rede para todos) exige espaços iguais. Aqui as
+    observações ganham zeros no fim até o maior tamanho, e as ações vão até o
+    maior número de fases; uma ação além das fases de um semáforo vira a fase 0
+    (comportamento do pad_action_space do SuperSuit). Grids sintéticos (2x2,
+    4x4) já são homogêneos e passam sem wrapper nenhum.
+    """
+    agents = env.possible_agents
+    first = agents[0]
+    if all(
+        env.observation_space(a) == env.observation_space(first) and env.action_space(a) == env.action_space(first)
+        for a in agents
+    ):
+        return env
+    return ss.pad_action_space_v0(ss.pad_observations_v0(env))
 
 
 def make_training_env(spec: ExperimentSpec, run_dir: Path):
@@ -402,7 +425,13 @@ class TrafficProbe:
       amostrada, igual para todos os controladores;
     - trocas de fase: mudanças no estado verde de cada semáforo entre duas
       amostras; amostras em amarelo ("y"/"u") são ignoradas, para o tempo fixo
-      (que troca fora das decisões) ser contado do mesmo jeito.
+      (que troca fora das decisões) ser contado do mesmo jeito;
+    - pressão: |veículos nas faixas de entrada - veículos nas faixas de saída|
+      de cada interseção (o módulo do get_pressure() do SUMO-RL, a mesma
+      contagem da recompensa "pressure"), média sobre interseções e amostras.
+      Menor é melhor: a interseção não acumula veículos de um lado só. O módulo
+      é necessário porque, somado na rede, o saldo com sinal se cancela (a
+      saída de uma interseção é a entrada da vizinha).
     """
 
     def __init__(self, base):
@@ -411,6 +440,8 @@ class TrafficProbe:
         self.co2_mg = 0.0
         self.last_green: dict[str, str] = {}
         self.switches = 0
+        self.pressure_sum = 0.0
+        self.pressure_n = 0
 
     def sample(self) -> None:
         sumo = self.base.sumo
@@ -421,6 +452,8 @@ class TrafficProbe:
             self.co2_mg += veh.getCO2Emission(v) * dt
         tl = sumo.trafficlight
         for ts in self.base.ts_ids:
+            self.pressure_sum += abs(self.base.traffic_signals[ts].get_pressure())
+            self.pressure_n += 1
             state = tl.getRedYellowGreenState(ts)
             if "y" in state or "u" in state:
                 continue
@@ -432,6 +465,7 @@ class TrafficProbe:
     def results(self) -> dict:
         waits = np.fromiter(self.veh_wait.values(), dtype=float)
         return {
+            "pressure": self.pressure_sum / self.pressure_n if self.pressure_n else 0.0,
             "wait_p95": float(np.percentile(waits, 95)) if waits.size else 0.0,
             "wait_max": float(waits.max()) if waits.size else 0.0,
             "co2_kg": self.co2_mg / 1e6,
