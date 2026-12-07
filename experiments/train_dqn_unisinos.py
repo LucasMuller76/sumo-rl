@@ -1,14 +1,22 @@
 """
 DQN + SUMO-RL — Av. Unisinos (rede OSM)
 
-Rede real da Av. Unisinos (São Leopoldo), extraída do OpenStreetMap, com 2
-semáforos: 456990814 e joinedS_456990819_456990820. Arquivos em
-sumo_rl/nets/unisinos-osm/ (copiados do repositório networks).
+Rede real da Av. Unisinos (São Leopoldo), gerada do OpenStreetMap por
+sumo_rl/nets/unisinos-osm/build/build.py (ver o README da pasta). Dois
+cruzamentos semaforizados, cada um com dois semáforos (um por pista da
+avenida) sob um controlador só — 1 agente por cruzamento:
 
-Um único DQN controla os dois semáforos (parameter sharing). Como eles têm
-números diferentes de faixas e de fases verdes (2 e 3), o _common.make_env
-iguala os espaços com padding (ver pad_heterogeneous) e o agent_indicator
-injeta a identidade do semáforo na observação.
+    joinedS_456990814_456990816  cruzamento oeste (acesso oeste do campus)
+    joinedS_456990819_456990820  cruzamento leste (acesso leste do campus)
+
+Ações de cada agente: 0 = fase "avenida" (as duas pistas seguem),
+1 = fase "travessia" (saída do campus e canteiro). O tráfego muda a cada
+episódio (chegadas de Poisson sorteadas pela semente do SUMO).
+
+Um único DQN controla os dois cruzamentos (parameter sharing). Como eles
+têm números diferentes de faixas controladas (observações de tamanho 23 e
+19), o _common.make_env iguala os espaços com padding (ver pad_heterogeneous)
+e o agent_indicator injeta a identidade do cruzamento na observação.
 
     python train_dqn_unisinos.py --show                 # ações aleatórias com GUI (sanity check)
     python train_dqn_unisinos.py --train [--seed N]     # treina uma semente (outputs/unisinos/dqn/seed_N/)
