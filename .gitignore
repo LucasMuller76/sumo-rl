@@ -132,3 +132,4 @@ settings.json
 # checkpoints, plots, per-run logs. Keep the tree local.
 /outputs/2x2/
 /outputs/4x4/
+/outputs/unisinos-networks-rl/
