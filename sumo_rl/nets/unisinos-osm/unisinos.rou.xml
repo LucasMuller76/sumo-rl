@@ -1,0 +1,188 @@
+<?xml version='1.0' encoding='utf-8'?>
+<routes>
+  <vType id="car" vClass="passenger" accel="2.6" decel="4.5" sigma="0.5" length="5" speedFactor="normc(1,0.1,0.2,2)" impatience="0.5" lcAssertive="1.5" />
+  <route id="r_av_oeste__av_leste" edges="1365875273 100530017#0 100530017#1 100530017#2 88573740#0 88573740#1 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 99279572#1" />
+  <route id="r_av_oeste__campus_oeste" edges="1365875273 100530017#0 82241289 1102443426" />
+  <route id="r_av_oeste__campus_leste" edges="1365875273 100530017#0 100530017#1 100530017#2 88573740#0 88573740#1 88573740#2 88573740#3 100530053 88576313" />
+  <route id="r_av_oeste__R01" edges="1365875273 100530017#0 100530017#1 100530017#2 88573740#0 88573740#1 88573740#2 82247230 88573738#1 88573738#2 -38497651#1 -1332923593" />
+  <route id="r_av_oeste__R02" edges="1365875273 100530017#0 100530017#1 100530017#2 88573740#0 88573740#1 88573740#2 82247230 88573738#1 88573738#2 -38497651#1 -38497651#0" />
+  <route id="r_av_oeste__R04" edges="1365875273 100530017#0 100530017#1 100530017#2 88573740#0 88573740#1 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 -58278420" />
+  <route id="r_av_oeste__R05" edges="1365875273 100530017#0 100530017#1 100530017#2 88573740#0 88573740#1 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 88576338#2 -58278421" />
+  <route id="r_av_oeste__R06" edges="1365875273 100530017#0 100530017#1 100530017#2 88573740#0 88573740#1 88573740#2 82247230 -58278422" />
+  <route id="r_av_oeste__R07" edges="1365875273 100530017#0 100530017#1 100530017#2 88573740#0 88573740#1 88573740#2 82247230 88573738#1 -82325545" />
+  <route id="r_av_leste__av_oeste" edges="88576338#0 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 88573738#3 88573738#4 88573738#5 88573738#6 99277009" />
+  <route id="r_av_leste__campus_leste" edges="88576338#0 88576338#1 88576338#2 88576338#3 88576338#4 38580060 82247288 88576313" />
+  <route id="r_av_leste__R01" edges="88576338#0 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 -38497651#1 -1332923593" />
+  <route id="r_av_leste__R02" edges="88576338#0 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 -38497651#1 -38497651#0" />
+  <route id="r_av_leste__R03" edges="88576338#0 58278418" />
+  <route id="r_av_leste__R04" edges="88576338#0 88576338#1 -58278420" />
+  <route id="r_av_leste__R05" edges="88576338#0 88576338#1 88576338#2 -58278421" />
+  <route id="r_av_leste__R06" edges="88576338#0 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 -58278422" />
+  <route id="r_av_leste__R07" edges="88576338#0 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 -82325545" />
+  <route id="r_campus_oeste__av_oeste" edges="1102443432 82241270 1102443429 38580058 88573738#6 99277009" />
+  <route id="r_campus_oeste__av_leste" edges="1102443432 82241270 1102443429 88573740#0 88573740#1 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 99279572#1" />
+  <route id="r_campus_oeste__campus_leste" edges="1102443432 82241270 1102443429 88573740#0 88573740#1 88573740#2 88573740#3 100530053 88576313" />
+  <route id="r_campus_oeste__R01" edges="1102443432 82241270 1102443429 88573740#0 88573740#1 88573740#2 82247230 88573738#1 88573738#2 -38497651#1 -1332923593" />
+  <route id="r_campus_oeste__R02" edges="1102443432 82241270 1102443429 88573740#0 88573740#1 88573740#2 82247230 88573738#1 88573738#2 -38497651#1 -38497651#0" />
+  <route id="r_campus_oeste__R04" edges="1102443432 82241270 1102443429 88573740#0 88573740#1 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 -58278420" />
+  <route id="r_campus_oeste__R05" edges="1102443432 82241270 1102443429 88573740#0 88573740#1 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 88576338#2 -58278421" />
+  <route id="r_campus_oeste__R06" edges="1102443432 82241270 1102443429 88573740#0 88573740#1 88573740#2 82247230 -58278422" />
+  <route id="r_campus_oeste__R07" edges="1102443432 82241270 1102443429 88573740#0 88573740#1 88573740#2 82247230 88573738#1 -82325545" />
+  <route id="r_campus_leste__av_oeste" edges="82247364 82247400 -38580060 88573738#0 88573738#1 88573738#2 88573738#3 88573738#4 88573738#5 88573738#6 99277009" />
+  <route id="r_campus_leste__av_leste" edges="82247364 905076566 100530009 100530007 99279572#0 99279572#1" />
+  <route id="r_campus_leste__R01" edges="82247364 82247400 -38580060 88573738#0 88573738#1 88573738#2 -38497651#1 -1332923593" />
+  <route id="r_campus_leste__R02" edges="82247364 82247400 -38580060 88573738#0 88573738#1 88573738#2 -38497651#1 -38497651#0" />
+  <route id="r_campus_leste__R04" edges="82247364 905076566 100530009 100530007 99279572#0 -58278420" />
+  <route id="r_campus_leste__R05" edges="82247364 905076566 100530009 100530007 99279572#0 88576338#2 -58278421" />
+  <route id="r_campus_leste__R06" edges="82247364 82247400 -38580060 88573738#0 -58278422" />
+  <route id="r_campus_leste__R07" edges="82247364 82247400 -38580060 88573738#0 88573738#1 -82325545" />
+  <route id="r_R01__av_oeste" edges="1332923593 38497651#1 88573738#3 88573738#4 88573738#5 88573738#6 99277009" />
+  <route id="r_R01__av_leste" edges="1332923593 38497651#1 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 99279572#1" />
+  <route id="r_R01__campus_leste" edges="1332923593 38497651#1 88573738#3 38580059 88573740#2 88573740#3 100530053 88576313" />
+  <route id="r_R01__R02" edges="1332923593 -38497651#0" />
+  <route id="r_R01__R04" edges="1332923593 38497651#1 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 -58278420" />
+  <route id="r_R01__R05" edges="1332923593 38497651#1 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 88576338#2 -58278421" />
+  <route id="r_R01__R06" edges="1332923593 38497651#1 88573738#3 38580059 88573740#2 82247230 -58278422" />
+  <route id="r_R01__R07" edges="1332923593 38497651#1 88573738#3 38580059 88573740#2 82247230 88573738#1 -82325545" />
+  <route id="r_R02__av_oeste" edges="38497651#0 38497651#1 88573738#3 88573738#4 88573738#5 88573738#6 99277009" />
+  <route id="r_R02__av_leste" edges="38497651#0 38497651#1 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 99279572#1" />
+  <route id="r_R02__campus_leste" edges="38497651#0 38497651#1 88573738#3 38580059 88573740#2 88573740#3 100530053 88576313" />
+  <route id="r_R02__R01" edges="38497651#0 -1332923593" />
+  <route id="r_R02__R04" edges="38497651#0 38497651#1 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 -58278420" />
+  <route id="r_R02__R05" edges="38497651#0 38497651#1 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 88576338#2 -58278421" />
+  <route id="r_R02__R06" edges="38497651#0 38497651#1 88573738#3 38580059 88573740#2 82247230 -58278422" />
+  <route id="r_R02__R07" edges="38497651#0 38497651#1 88573738#3 38580059 88573740#2 82247230 88573738#1 -82325545" />
+  <route id="r_R03__av_oeste" edges="-58278418 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 88573738#3 88573738#4 88573738#5 88573738#6 99277009" />
+  <route id="r_R03__av_leste" edges="-58278418 88576338#1 99279572#1" />
+  <route id="r_R03__campus_leste" edges="-58278418 88576338#1 88576338#2 88576338#3 88576338#4 38580060 82247288 88576313" />
+  <route id="r_R03__R01" edges="-58278418 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 -38497651#1 -1332923593" />
+  <route id="r_R03__R02" edges="-58278418 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 -38497651#1 -38497651#0" />
+  <route id="r_R03__R04" edges="-58278418 88576338#1 -58278420" />
+  <route id="r_R03__R05" edges="-58278418 88576338#1 88576338#2 -58278421" />
+  <route id="r_R03__R06" edges="-58278418 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 -58278422" />
+  <route id="r_R03__R07" edges="-58278418 88576338#1 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 -82325545" />
+  <route id="r_R04__av_oeste" edges="58278420 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 88573738#3 88573738#4 88573738#5 88573738#6 99277009" />
+  <route id="r_R04__av_leste" edges="58278420 99279572#1" />
+  <route id="r_R04__campus_leste" edges="58278420 88576338#2 88576338#3 88576338#4 38580060 82247288 88576313" />
+  <route id="r_R04__R01" edges="58278420 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 -38497651#1 -1332923593" />
+  <route id="r_R04__R02" edges="58278420 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 -38497651#1 -38497651#0" />
+  <route id="r_R04__R05" edges="58278420 88576338#2 -58278421" />
+  <route id="r_R04__R06" edges="58278420 88576338#2 88576338#3 88576338#4 88573738#0 -58278422" />
+  <route id="r_R04__R07" edges="58278420 88576338#2 88576338#3 88576338#4 88573738#0 88573738#1 -82325545" />
+  <route id="r_R05__av_oeste" edges="58278421 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 88573738#3 88573738#4 88573738#5 88573738#6 99277009" />
+  <route id="r_R05__av_leste" edges="58278421 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 99279572#1" />
+  <route id="r_R05__campus_leste" edges="58278421 88576338#3 88576338#4 38580060 82247288 88576313" />
+  <route id="r_R05__R01" edges="58278421 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 -38497651#1 -1332923593" />
+  <route id="r_R05__R02" edges="58278421 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 -38497651#1 -38497651#0" />
+  <route id="r_R05__R04" edges="58278421 88576338#3 88576338#4 88573738#0 88573738#1 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 -58278420" />
+  <route id="r_R05__R06" edges="58278421 88576338#3 88576338#4 88573738#0 -58278422" />
+  <route id="r_R05__R07" edges="58278421 88576338#3 88576338#4 88573738#0 88573738#1 -82325545" />
+  <route id="r_R06__av_oeste" edges="58278422 88573738#1 88573738#2 88573738#3 88573738#4 88573738#5 88573738#6 99277009" />
+  <route id="r_R06__av_leste" edges="58278422 88573738#1 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 99279572#1" />
+  <route id="r_R06__campus_leste" edges="58278422 88573738#1 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530053 88576313" />
+  <route id="r_R06__R01" edges="58278422 88573738#1 88573738#2 -38497651#1 -1332923593" />
+  <route id="r_R06__R02" edges="58278422 88573738#1 88573738#2 -38497651#1 -38497651#0" />
+  <route id="r_R06__R04" edges="58278422 88573738#1 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 -58278420" />
+  <route id="r_R06__R05" edges="58278422 88573738#1 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 88576338#2 -58278421" />
+  <route id="r_R06__R07" edges="58278422 88573738#1 -82325545" />
+  <route id="r_R07__av_oeste" edges="82325545 88573738#2 88573738#3 88573738#4 88573738#5 88573738#6 99277009" />
+  <route id="r_R07__av_leste" edges="82325545 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 99279572#1" />
+  <route id="r_R07__campus_leste" edges="82325545 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530053 88576313" />
+  <route id="r_R07__R01" edges="82325545 88573738#2 -38497651#1 -1332923593" />
+  <route id="r_R07__R02" edges="82325545 88573738#2 -38497651#1 -38497651#0" />
+  <route id="r_R07__R04" edges="82325545 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 -58278420" />
+  <route id="r_R07__R05" edges="82325545 88573738#2 88573738#3 38580059 88573740#2 88573740#3 100530077 93253781 100530009 100530007 99279572#0 88576338#2 -58278421" />
+  <route id="r_R07__R06" edges="82325545 88573738#2 88573738#3 38580059 88573740#2 82247230 -58278422" />
+  <flow id="av_oeste__av_leste" type="car" route="r_av_oeste__av_leste" begin="0" end="3600" period="exp(0.236794)" departLane="best" departSpeed="max" />
+  <flow id="av_oeste__campus_oeste" type="car" route="r_av_oeste__campus_oeste" begin="0" end="3600" period="exp(0.035519)" departLane="best" departSpeed="max" />
+  <flow id="av_oeste__campus_leste" type="car" route="r_av_oeste__campus_leste" begin="0" end="3600" period="exp(0.047359)" departLane="best" departSpeed="max" />
+  <flow id="av_oeste__R01" type="car" route="r_av_oeste__R01" begin="0" end="3600" period="exp(0.008880)" departLane="best" departSpeed="max" />
+  <flow id="av_oeste__R02" type="car" route="r_av_oeste__R02" begin="0" end="3600" period="exp(0.005920)" departLane="best" departSpeed="max" />
+  <flow id="av_oeste__R04" type="car" route="r_av_oeste__R04" begin="0" end="3600" period="exp(0.005920)" departLane="best" departSpeed="max" />
+  <flow id="av_oeste__R05" type="car" route="r_av_oeste__R05" begin="0" end="3600" period="exp(0.008880)" departLane="best" departSpeed="max" />
+  <flow id="av_oeste__R06" type="car" route="r_av_oeste__R06" begin="0" end="3600" period="exp(0.005920)" departLane="best" departSpeed="max" />
+  <flow id="av_oeste__R07" type="car" route="r_av_oeste__R07" begin="0" end="3600" period="exp(0.005920)" departLane="best" departSpeed="max" />
+  <flow id="av_leste__av_oeste" type="car" route="r_av_leste__av_oeste" begin="0" end="3600" period="exp(0.253411)" departLane="best" departSpeed="max" />
+  <flow id="av_leste__campus_leste" type="car" route="r_av_leste__campus_leste" begin="0" end="3600" period="exp(0.050682)" departLane="best" departSpeed="max" />
+  <flow id="av_leste__R01" type="car" route="r_av_leste__R01" begin="0" end="3600" period="exp(0.009503)" departLane="best" departSpeed="max" />
+  <flow id="av_leste__R02" type="car" route="r_av_leste__R02" begin="0" end="3600" period="exp(0.006335)" departLane="best" departSpeed="max" />
+  <flow id="av_leste__R03" type="car" route="r_av_leste__R03" begin="0" end="3600" period="exp(0.012671)" departLane="best" departSpeed="max" />
+  <flow id="av_leste__R04" type="car" route="r_av_leste__R04" begin="0" end="3600" period="exp(0.006335)" departLane="best" departSpeed="max" />
+  <flow id="av_leste__R05" type="car" route="r_av_leste__R05" begin="0" end="3600" period="exp(0.009503)" departLane="best" departSpeed="max" />
+  <flow id="av_leste__R06" type="car" route="r_av_leste__R06" begin="0" end="3600" period="exp(0.006335)" departLane="best" departSpeed="max" />
+  <flow id="av_leste__R07" type="car" route="r_av_leste__R07" begin="0" end="3600" period="exp(0.006335)" departLane="best" departSpeed="max" />
+  <flow id="campus_oeste__av_oeste" type="car" route="r_campus_oeste__av_oeste" begin="0" end="3600" period="exp(0.023392)" departLane="best" departSpeed="max" />
+  <flow id="campus_oeste__av_leste" type="car" route="r_campus_oeste__av_leste" begin="0" end="3600" period="exp(0.023392)" departLane="best" departSpeed="max" />
+  <flow id="campus_oeste__campus_leste" type="car" route="r_campus_oeste__campus_leste" begin="0" end="3600" period="exp(0.004678)" departLane="best" departSpeed="max" />
+  <flow id="campus_oeste__R01" type="car" route="r_campus_oeste__R01" begin="0" end="3600" period="exp(0.000877)" departLane="best" departSpeed="max" />
+  <flow id="campus_oeste__R02" type="car" route="r_campus_oeste__R02" begin="0" end="3600" period="exp(0.000585)" departLane="best" departSpeed="max" />
+  <flow id="campus_oeste__R04" type="car" route="r_campus_oeste__R04" begin="0" end="3600" period="exp(0.000585)" departLane="best" departSpeed="max" />
+  <flow id="campus_oeste__R05" type="car" route="r_campus_oeste__R05" begin="0" end="3600" period="exp(0.000877)" departLane="best" departSpeed="max" />
+  <flow id="campus_oeste__R06" type="car" route="r_campus_oeste__R06" begin="0" end="3600" period="exp(0.000585)" departLane="best" departSpeed="max" />
+  <flow id="campus_oeste__R07" type="car" route="r_campus_oeste__R07" begin="0" end="3600" period="exp(0.000585)" departLane="best" departSpeed="max" />
+  <flow id="campus_leste__av_oeste" type="car" route="r_campus_leste__av_oeste" begin="0" end="3600" period="exp(0.038314)" departLane="best" departSpeed="max" />
+  <flow id="campus_leste__av_leste" type="car" route="r_campus_leste__av_leste" begin="0" end="3600" period="exp(0.038314)" departLane="best" departSpeed="max" />
+  <flow id="campus_leste__R01" type="car" route="r_campus_leste__R01" begin="0" end="3600" period="exp(0.001437)" departLane="best" departSpeed="max" />
+  <flow id="campus_leste__R02" type="car" route="r_campus_leste__R02" begin="0" end="3600" period="exp(0.000958)" departLane="best" departSpeed="max" />
+  <flow id="campus_leste__R04" type="car" route="r_campus_leste__R04" begin="0" end="3600" period="exp(0.000958)" departLane="best" departSpeed="max" />
+  <flow id="campus_leste__R05" type="car" route="r_campus_leste__R05" begin="0" end="3600" period="exp(0.001437)" departLane="best" departSpeed="max" />
+  <flow id="campus_leste__R06" type="car" route="r_campus_leste__R06" begin="0" end="3600" period="exp(0.000958)" departLane="best" departSpeed="max" />
+  <flow id="campus_leste__R07" type="car" route="r_campus_leste__R07" begin="0" end="3600" period="exp(0.000958)" departLane="best" departSpeed="max" />
+  <flow id="R01__av_oeste" type="car" route="r_R01__av_oeste" begin="0" end="3600" period="exp(0.017825)" departLane="best" departSpeed="max" />
+  <flow id="R01__av_leste" type="car" route="r_R01__av_leste" begin="0" end="3600" period="exp(0.017825)" departLane="best" departSpeed="max" />
+  <flow id="R01__campus_leste" type="car" route="r_R01__campus_leste" begin="0" end="3600" period="exp(0.003565)" departLane="best" departSpeed="max" />
+  <flow id="R01__R02" type="car" route="r_R01__R02" begin="0" end="3600" period="exp(0.000446)" departLane="best" departSpeed="max" />
+  <flow id="R01__R04" type="car" route="r_R01__R04" begin="0" end="3600" period="exp(0.000446)" departLane="best" departSpeed="max" />
+  <flow id="R01__R05" type="car" route="r_R01__R05" begin="0" end="3600" period="exp(0.000668)" departLane="best" departSpeed="max" />
+  <flow id="R01__R06" type="car" route="r_R01__R06" begin="0" end="3600" period="exp(0.000446)" departLane="best" departSpeed="max" />
+  <flow id="R01__R07" type="car" route="r_R01__R07" begin="0" end="3600" period="exp(0.000446)" departLane="best" departSpeed="max" />
+  <flow id="R02__av_oeste" type="car" route="r_R02__av_oeste" begin="0" end="3600" period="exp(0.011820)" departLane="best" departSpeed="max" />
+  <flow id="R02__av_leste" type="car" route="r_R02__av_leste" begin="0" end="3600" period="exp(0.011820)" departLane="best" departSpeed="max" />
+  <flow id="R02__campus_leste" type="car" route="r_R02__campus_leste" begin="0" end="3600" period="exp(0.002364)" departLane="best" departSpeed="max" />
+  <flow id="R02__R01" type="car" route="r_R02__R01" begin="0" end="3600" period="exp(0.000443)" departLane="best" departSpeed="max" />
+  <flow id="R02__R04" type="car" route="r_R02__R04" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R02__R05" type="car" route="r_R02__R05" begin="0" end="3600" period="exp(0.000443)" departLane="best" departSpeed="max" />
+  <flow id="R02__R06" type="car" route="r_R02__R06" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R02__R07" type="car" route="r_R02__R07" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R03__av_oeste" type="car" route="r_R03__av_oeste" begin="0" end="3600" period="exp(0.023392)" departLane="best" departSpeed="max" />
+  <flow id="R03__av_leste" type="car" route="r_R03__av_leste" begin="0" end="3600" period="exp(0.023392)" departLane="best" departSpeed="max" />
+  <flow id="R03__campus_leste" type="car" route="r_R03__campus_leste" begin="0" end="3600" period="exp(0.004678)" departLane="best" departSpeed="max" />
+  <flow id="R03__R01" type="car" route="r_R03__R01" begin="0" end="3600" period="exp(0.000877)" departLane="best" departSpeed="max" />
+  <flow id="R03__R02" type="car" route="r_R03__R02" begin="0" end="3600" period="exp(0.000585)" departLane="best" departSpeed="max" />
+  <flow id="R03__R04" type="car" route="r_R03__R04" begin="0" end="3600" period="exp(0.000585)" departLane="best" departSpeed="max" />
+  <flow id="R03__R05" type="car" route="r_R03__R05" begin="0" end="3600" period="exp(0.000877)" departLane="best" departSpeed="max" />
+  <flow id="R03__R06" type="car" route="r_R03__R06" begin="0" end="3600" period="exp(0.000585)" departLane="best" departSpeed="max" />
+  <flow id="R03__R07" type="car" route="r_R03__R07" begin="0" end="3600" period="exp(0.000585)" departLane="best" departSpeed="max" />
+  <flow id="R04__av_oeste" type="car" route="r_R04__av_oeste" begin="0" end="3600" period="exp(0.011820)" departLane="best" departSpeed="max" />
+  <flow id="R04__av_leste" type="car" route="r_R04__av_leste" begin="0" end="3600" period="exp(0.011820)" departLane="best" departSpeed="max" />
+  <flow id="R04__campus_leste" type="car" route="r_R04__campus_leste" begin="0" end="3600" period="exp(0.002364)" departLane="best" departSpeed="max" />
+  <flow id="R04__R01" type="car" route="r_R04__R01" begin="0" end="3600" period="exp(0.000443)" departLane="best" departSpeed="max" />
+  <flow id="R04__R02" type="car" route="r_R04__R02" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R04__R05" type="car" route="r_R04__R05" begin="0" end="3600" period="exp(0.000443)" departLane="best" departSpeed="max" />
+  <flow id="R04__R06" type="car" route="r_R04__R06" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R04__R07" type="car" route="r_R04__R07" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R05__av_oeste" type="car" route="r_R05__av_oeste" begin="0" end="3600" period="exp(0.017825)" departLane="best" departSpeed="max" />
+  <flow id="R05__av_leste" type="car" route="r_R05__av_leste" begin="0" end="3600" period="exp(0.017825)" departLane="best" departSpeed="max" />
+  <flow id="R05__campus_leste" type="car" route="r_R05__campus_leste" begin="0" end="3600" period="exp(0.003565)" departLane="best" departSpeed="max" />
+  <flow id="R05__R01" type="car" route="r_R05__R01" begin="0" end="3600" period="exp(0.000668)" departLane="best" departSpeed="max" />
+  <flow id="R05__R02" type="car" route="r_R05__R02" begin="0" end="3600" period="exp(0.000446)" departLane="best" departSpeed="max" />
+  <flow id="R05__R04" type="car" route="r_R05__R04" begin="0" end="3600" period="exp(0.000446)" departLane="best" departSpeed="max" />
+  <flow id="R05__R06" type="car" route="r_R05__R06" begin="0" end="3600" period="exp(0.000446)" departLane="best" departSpeed="max" />
+  <flow id="R05__R07" type="car" route="r_R05__R07" begin="0" end="3600" period="exp(0.000446)" departLane="best" departSpeed="max" />
+  <flow id="R06__av_oeste" type="car" route="r_R06__av_oeste" begin="0" end="3600" period="exp(0.011820)" departLane="best" departSpeed="max" />
+  <flow id="R06__av_leste" type="car" route="r_R06__av_leste" begin="0" end="3600" period="exp(0.011820)" departLane="best" departSpeed="max" />
+  <flow id="R06__campus_leste" type="car" route="r_R06__campus_leste" begin="0" end="3600" period="exp(0.002364)" departLane="best" departSpeed="max" />
+  <flow id="R06__R01" type="car" route="r_R06__R01" begin="0" end="3600" period="exp(0.000443)" departLane="best" departSpeed="max" />
+  <flow id="R06__R02" type="car" route="r_R06__R02" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R06__R04" type="car" route="r_R06__R04" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R06__R05" type="car" route="r_R06__R05" begin="0" end="3600" period="exp(0.000443)" departLane="best" departSpeed="max" />
+  <flow id="R06__R07" type="car" route="r_R06__R07" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R07__av_oeste" type="car" route="r_R07__av_oeste" begin="0" end="3600" period="exp(0.011820)" departLane="best" departSpeed="max" />
+  <flow id="R07__av_leste" type="car" route="r_R07__av_leste" begin="0" end="3600" period="exp(0.011820)" departLane="best" departSpeed="max" />
+  <flow id="R07__campus_leste" type="car" route="r_R07__campus_leste" begin="0" end="3600" period="exp(0.002364)" departLane="best" departSpeed="max" />
+  <flow id="R07__R01" type="car" route="r_R07__R01" begin="0" end="3600" period="exp(0.000443)" departLane="best" departSpeed="max" />
+  <flow id="R07__R02" type="car" route="r_R07__R02" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R07__R04" type="car" route="r_R07__R04" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+  <flow id="R07__R05" type="car" route="r_R07__R05" begin="0" end="3600" period="exp(0.000443)" departLane="best" departSpeed="max" />
+  <flow id="R07__R06" type="car" route="r_R07__R06" begin="0" end="3600" period="exp(0.000296)" departLane="best" departSpeed="max" />
+</routes>
